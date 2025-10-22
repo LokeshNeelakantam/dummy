@@ -1,0 +1,63 @@
+div{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    animation-name: disco;
+    animation-duration: 5s;
+    animation-iteration-count: infinite;
+    animation-delay: 2s;
+    animation-direction: alternate;
+    animation-fill-mode: backwards;
+}
+
+i{
+    color: rgb(242, 70, 23);
+    animation: heart 4s ease-in 1s infinite;
+}
+
+@keyframes heart{
+    /* from{
+        font-size: 16px;
+
+    }
+    to{
+        font-size: 50px; */
+        0% {
+            font-size: 16px;
+        }
+        25%{
+            font-size: 100px;
+        }
+         50%{
+            font-size: 16px;
+        }
+        75%{
+            font-size: 100px;
+        }
+        100%{
+            font-size: 16px;
+        }
+
+    }
+@keyframes disco {
+    0% {
+            background-color: black;
+           
+        }
+        25%{
+            background-color: bisque;
+        }
+         50%{
+            background-color: blue;
+        
+        }
+        75%{
+            background-color: cadetblue;
+        
+        }
+        100%{
+            background-color: antiquewhite;
+           
+        }
+}
